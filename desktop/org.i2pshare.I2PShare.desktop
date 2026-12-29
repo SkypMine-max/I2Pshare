@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=I2PShare
+Exec=i2pshare
+Terminal=false
+Type=Application
+Icon=org.i2pshare.I2PShare
+Categories=Network;FileTransfer;
+Keywords=i2p;anonymity;privacy;i2p service;file sharing;file hosting;
+StartupNotify=true
+StartupWMClass=i2pshare
